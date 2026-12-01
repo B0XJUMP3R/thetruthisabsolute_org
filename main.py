@@ -1,0 +1,16 @@
+#!/bin/python
+
+
+from flask import Flask
+
+'''
+This is the main file to execute the app. In development for now (meaning it
+missing a ton of stuff it needs to run correctly.)
+'''
+
+app = Flask(__name__)
+
+
+if __name__=='__main__':
+    app.run(debug=True)
+
