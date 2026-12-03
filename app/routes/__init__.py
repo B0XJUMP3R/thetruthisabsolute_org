@@ -9,7 +9,7 @@ from flask import Flask
 
 def create_app(): # This is to configure the app for initialization
     app = Flask(__name__)
-    app.config['SECRET_KEY') = 'ORALE VATO'
+    app.config['SECRET_KEY'] = 'ORALE VATO'
 
     print('app_created')
 

@@ -10,7 +10,7 @@ missing a ton of stuff it needs to run correctly.)
 
 app = Flask(__name__)
 
-from . import create_app # import create_app method to with print statement for troubleshooting
+from app.routes import create_app # import create_app method to with print statement for troubleshooting
 
 create_app()
 

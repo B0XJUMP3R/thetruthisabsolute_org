@@ -8,9 +8,9 @@ that the web application will need to properly interact
 from flask import Blueprint, render_template
 # Modules will be added as the web app progresses
 
-views = Blueprint('views', __name__,
-                  template_folder='templates')
+routes = Blueprint('routes', __name__,
+                  root_path='/main.py')
 
-@views.route('/') # root; this is the 'home base' route
+@routes.route('/') # root; this is the 'home base' route
 def hello():
     return 'Hello, World!'
