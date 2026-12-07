@@ -12,4 +12,5 @@ routes = Blueprint('routes', __name__)
 
 @routes.route('/') # root; this is the 'home base' route
 def hello():
+    print('function returned')
     return 'Hello, World!'
