@@ -10,7 +10,7 @@ missing a ton of stuff it needs to run correctly.)
 
 app = Flask(__name__)
 
-from app.routes.routes import hello # import routes variable to register to create a useable file organizational structure
+from app.routes.routes import routes # import routes variable to register to create a useable file organizational structure
 
 hello()
 
