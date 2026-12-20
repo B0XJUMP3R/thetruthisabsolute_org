@@ -15,5 +15,5 @@ from app.routes.routes import routes, hello # import routes variable to register
 hello()
 
 if __name__=='__main__':
-    app.run(debug=True)
+    app.run(debug=True, use_reloader=False)
 
