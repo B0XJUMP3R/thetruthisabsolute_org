@@ -12,5 +12,6 @@ routes = Blueprint('routes', __name__)
 
 @routes.route('/') # root; this is the 'home base' route
 def hello():
-    print('function returned')
+    #print('function returned') # This print statement help me see that Flask automatically calls the hello()
+                                # function when the URL '/' is visited in the browser. No need to manually call hello()
     return 'Hello, World!'
